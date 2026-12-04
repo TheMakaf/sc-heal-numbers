@@ -17,6 +17,14 @@ A small client-side mod made for the **Star Conflict Europe (Unofficial Server)*
 - Client only: nothing changes on the server, other players see no difference, the game plays as usual without the mod.
 - Heals on non-player targets (turrets, drones) are not shown.
 
+## Compatibility
+
+- Client: the final Steam build **1.99.0.167303** (64-bit `win64\game.exe`, SHA-256 `3B017338E334EC1F3F4C21F53BA7E34A444D8B5B528299781650BAB54B3FD938`).
+  The game shows the build at the top of its log: `Build: StarConflict 1.99.0.167303`.
+  Any other `game.exe` is left untouched: the script stops with "Unknown game.exe version".
+- Server: any. The server already sends every heal to the client; nothing is needed on the server side.
+- Works with the plain Steam start and with the community launcher (the launcher does not touch these files).
+
 ## Install
 
 1. Close the game.
@@ -72,6 +80,14 @@ Not affiliated with Gaijin Entertainment or Targem Games. Use at your own risk. 
 - Полученный **вами** хил, как и раньше, показывается во входящих эффектах.
 - Только клиент: на сервере ничего не меняется, другие игроки разницы не видят, без мода игра работает как обычно.
 - Хил по целям, которые не игроки (турели, дроны), не показывается.
+
+### Совместимость
+
+- Клиент: финальная сборка Steam **1.99.0.167303** (64-битный `win64\game.exe`, SHA-256 `3B017338E334EC1F3F4C21F53BA7E34A444D8B5B528299781650BAB54B3FD938`).
+  Сборка видна в начале лога игры: `Build: StarConflict 1.99.0.167303`.
+  Любой другой `game.exe` скрипт не трогает и останавливается с сообщением "Unknown game.exe version".
+- Сервер: любой. Сервер и так присылает клиенту все хилы, на стороне сервера ничего не нужно.
+- Работает и при обычном запуске через Steam, и через лаунчер сообщества (лаунчер эти файлы не трогает).
 
 ### Установка
 
