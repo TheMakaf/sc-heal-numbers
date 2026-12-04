@@ -3,6 +3,8 @@
 Green floating numbers over allies when **you** heal them, like the damage numbers over enemies.
 A small client-side mod made for the **Star Conflict Europe (Unofficial Server)** community.
 
+![Green heal numbers over an ally](preview.png)
+
 - Website: https://star-conflict-eu-server.mak17.workers.dev
 - Discord: https://discord.gg/83YkbJbwxx
 - Telegram: https://t.me/star_conflict_europe
