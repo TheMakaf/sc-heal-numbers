@@ -3,6 +3,9 @@
 Green floating numbers over allies when **you** heal them, like the damage numbers over enemies.
 A small client-side mod made for the **Star Conflict Europe (Unofficial Server)** community.
 
+> **The main repository is now [SC Mod Manager](https://github.com/TheMakaf/sc-mod-manager).** It installs these heal numbers too
+> (same changes, installs made with this script are recognised) and adds other client mods, such as the space scanner ring colours.
+
 ![Green heal numbers over an ally](preview.png)
 
 - Website: https://star-conflict-eu-server.mak17.workers.dev
@@ -70,6 +73,9 @@ Not affiliated with Gaijin Entertainment or Targem Games. Use at your own risk. 
 
 Зелёные всплывающие цифры над союзниками, когда **вы** их лечите, как цифры урона над врагами.
 Небольшой клиентский мод сообщества **Star Conflict Europe (Unofficial Server)**.
+
+> **Основной репозиторий теперь [SC Mod Manager](https://github.com/TheMakaf/sc-mod-manager).** Он ставит и эти цифры отхила
+> (те же изменения, установка этим скриптом распознаётся) и другие клиентские моды, например цвета кольца пространственного сканера.
 
 - Сайт: https://star-conflict-eu-server.mak17.workers.dev
 - Discord: https://discord.gg/83YkbJbwxx
